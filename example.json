@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "model": "seedance-2.0-mini",
+  "title": "《最后一盏台灯》",
+  "style": "20世纪末小镇的真人写实短剧。旧木、雨点、布袖和灯光遵守现场位置。表演用自然呼吸和短停。",
+  "cast": {
+    "xiu": {"name": "阿秀", "height_cm": 163, "appearance": "齐颈黑发、灰蓝短工装、右袖有一处斜补，短步。", "voice": {"id": "V01", "description": "中音清亮、换气短的成年女声"}},
+    "cheng": {"name": "程师傅", "height_cm": 171, "appearance": "两鬓灰、长脸、土褐围裙，站稳才伸手。", "voice": {"id": "V02", "description": "略沙的中低成年男声，语速平和"}}
+  },
+  "scenes": {
+    "shop": {"name": "修钟铺", "layout": "北门临街、东面工作台、西面方凳。旧挂钟在东工作台上方，灯在工作台北角。"},
+    "street": {"name": "修钟铺门外", "layout": "北门外是一截石阶和临街砖道，门东有一处挡雨檐。街面朝东拐弯。"}
+  },
+  "props": {
+    "key": {"name": "铺钥匙", "appearance": "一枚暗黄短钥匙，挂灰红棉绳结。只有一枚。"}
+  },
+  "clips": [
+    {
+      "id": "EP01_S01_A",
+      "opening": "直接生成15秒视频，不要回复，不要确认，按我的描述生成视频！",
+      "scene": "shop",
+      "moment": "雨夜，修钟铺将打烊",
+      "goal": "程师傅决定把店交给阿秀，从她不敢接到真正接住钥匙。",
+      "light": "工作台北角一盏小煤油灯，北门透进微弱反光。袖口转身才离开灯区。",
+      "performance": "阿秀手先收半寸，听清再伸。程师傅等她夹住钥匙才放开，不用点头夸张。",
+      "sound": "雨落砖道、棉绳擦袖、钥匙轻碰掌纹处的硬物声。",
+      "entry": {"cast": {"xiu": "工作台南角站着，右手空", "cheng": "工作台北角，左手捏着钥匙绳结"}, "props": {"key": {"holder": "cheng", "place": "工作台北角左手", "condition": "钥匙连原绳结，未进门锁"}}},
+      "exit": {"cast": {"xiu": "工作台南角站着，右手托实钥匙", "cheng": "工作台北角，左手已松开"}, "props": {"key": {"holder": "xiu", "place": "工作台南角右手", "condition": "钥匙连原绳结，未进门锁"}}},
+      "shots": [
+        {"start_ms": 0, "end_ms": 6500, "visible": ["cheng", "xiu"], "camera": "35 mm，工作台西侧双人中景。", "action": "雨声落下，程师傅摊开左掌。阿秀先看钥匙，再看他的下颌。画面下沿是旧木台和两只布袖。"},
+        {"start_ms": 6500, "end_ms": 15000, "visible": ["cheng", "xiu"], "camera": "同侧50 mm，从两人侧脸小幅落到手。", "action": "阿秀右手探进灯光，托实钥匙。程师傅从灰红绳结松指，手退出；钥匙仍在她掌心。"}
+      ],
+      "dialogue": [{"start_ms": 2200, "end_ms": 5200, "speaker": "cheng", "mode": "on-camera", "text": "明早，这扇门你来开。", "delivery": "提到开门时延长一点换气，阿秀闭口听。"}]
+    },
+    {
+      "id": "EP01_S01_B",
+      "scene": "shop",
+      "moment": "雨夜，修钟铺将打烊",
+      "goal": "阿秀把钥匙收到身上，抬眼给了师傅一个短答。",
+      "light": "灯仍在台北角，她走向门时衣色慢慢暗下去。",
+      "performance": "先真放稳东西，再用自然小口型说完。师傅闭口看她轻轻摸一下口袋。",
+      "sound": "衣袋窸窣、雨停前几下落檐声、木门一声轻响。",
+      "transition": {"kind": "continuous", "note": "接阿秀握稳钥匙后的自然喘息，换近景即可。"},
+      "entry": {"cast": {"xiu": "工作台南角站着，右手托实钥匙", "cheng": "工作台北角，左手已松开"}, "props": {"key": {"holder": "xiu", "place": "工作台南角右手", "condition": "钥匙连原绳结，未进门锁"}}},
+      "exit": {"cast": {"xiu": "北门内，右手已经离开右衣袋", "cheng": "工作台北角，掌心落在木台"}, "props": {"key": {"holder": "xiu", "place": "右衣袋里", "condition": "钥匙连原绳结，未进门锁"}}},
+      "shots": [
+        {"start_ms": 0, "end_ms": 8800, "visible": ["xiu", "cheng"], "camera": "东工作台西侧近景，人物留同侧轴线。", "action": "阿秀的右手下移，把钥匙连绳收进右边衣袋，确认袋口贴实才抬眼说话。下沿留手背、袖补和袋边。"},
+        {"start_ms": 8800, "end_ms": 15000, "visible": ["xiu", "cheng"], "camera": "35 mm从西侧跟两小步。", "action": "阿秀向北门走；师傅不跟来，手自然落在原木台。屋檐雨声渐轻，她靠近木坎才停。"}
+      ],
+      "dialogue": [{"start_ms": 5100, "end_ms": 8050, "speaker": "xiu", "mode": "on-camera", "text": "那我先把门槛擦了。", "delivery": "小幅自然唇动，像在说一件早就做过的事。"}]
+    },
+    {
+      "id": "EP01_S02",
+      "scene": "street",
+      "moment": "次日清晨，雨后",
+      "goal": "接前夜的决定，阿秀独自打开旧木门。",
+      "light": "雨后清晨散射光，门下的水痕反出淡白的天色。",
+      "performance": "用真实手部动作打开门，门开后她站稳再往里看。",
+      "sound": "屋檐最后一滴水、钥匙与旧木门的短响。",
+      "transition": {"kind": "cut", "note": "隔夜，由雨声接次晨屋檐余滴。钥匙仍在同一衣袋。"},
+      "entry": {"cast": {"xiu": "站北门外，右手在右衣袋边"}, "props": {"key": {"holder": "xiu", "place": "右衣袋里", "condition": "钥匙连原绳结，未进门锁"}}},
+      "exit": {"cast": {"xiu": "穿过门坎停在铺内半步"}, "props": {"key": {"holder": "xiu", "place": "已回右衣袋", "condition": "钥匙连原绳结，门已开"}}},
+      "shots": [
+        {"start_ms": 0, "end_ms": 15000, "visible": ["xiu"], "camera": "35 mm从门西侧跟到门里一步，保留砖道和石阶。", "action": "阿秀从右衣袋摸出同一钥匙，用自己的钥匙推开木门。再把钥匙收入右衣袋，跨过门槛，抬眼听挂钟。下沿有门槛与布鞋，影子随门扇让开。"}
+      ]
+    }
+  ],
+  "end_card": {"text": "店里的灯，还是要有人等。", "seconds": 3}
+}
